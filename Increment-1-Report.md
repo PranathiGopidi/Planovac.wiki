@@ -52,6 +52,18 @@ Classes:
 
 Classes button allows a student to add, drop or view classes.
 
+Profile:
+
+![](https://raw.githubusercontent.com/PranathiGopidi/ASETeam10/master/Increment1/Documentation/Screenshots/profile.PNG)
+
+On clicking profile button student can view his/her details like name, student id and SSO.
+
+Discuss:
+
+https://raw.githubusercontent.com/PranathiGopidi/ASETeam10/master/Increment1/Documentation/Screenshots/discuss.PNG
+
+Discuss button views all the discussions between students and also professor.
+
 A detailed report named ASE_Project_Increment1_Report is pushed into Documentation folder in Github which is available in the link provided: https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Documentation/Reports
 
 The diagramatic representation of the project is shown thorugh UML designing. 
@@ -60,7 +72,7 @@ Sequence Diagram:
 https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/UMLdiagram/New%20Student%20Registration_Seq%20Diagram.png  
 Class Diagram:
 
-
+https://raw.githubusercontent.com/PranathiGopidi/ASETeam10/master/Increment1/Documentation/UMLdiagram/class%20diagram.GIF
 
 Source Code for Web Application is written mostly in HTML and CSS.
 https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Source/Planovac
