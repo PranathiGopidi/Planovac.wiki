@@ -83,6 +83,8 @@ Class Diagram:
 Work Flow Diagram:
 ![](https://raw.githubusercontent.com/PranathiGopidi/ASETeam10/master/Increment1/Documentation/UMLdiagram/workflow.png)
 
+A detailed report named ASE_Project_Increment1_Report is pushed into Documentation folder in Github which is available in the link provided: https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Documentation/Reports
+
 Source Code for Web Application is written mostly in HTML and CSS.
 https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Source/Planovac
 
