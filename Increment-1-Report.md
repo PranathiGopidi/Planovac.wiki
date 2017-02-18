@@ -23,7 +23,20 @@ Register page lets the user to enter all the basic details needed to log into th
 
 ![register](https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/Screenshots/register2.PNG)
 
-As the report too long to present in Wiki Page, a detailed report named ASE_Project_Increment1_Report is pushed into Documentation folder in Github which is available in the link provided: https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Documentation/Reports
+## Home Page:
+Home page consists of all the options where students can view the profiles, classes, tasks and their events on the google calendar.
+
+![](https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/Screenshots/home.PNG)
+
+This pages uses Google calendar API, so the students can view their events, tasks, exam timings and plan their schedule accordingly.
+
+![](https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/Screenshots/calendar.PNG)
+
+![](https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/Screenshots/calendar2.PNG)
+
+
+
+ A detailed report named ASE_Project_Increment1_Report is pushed into Documentation folder in Github which is available in the link provided: https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Documentation/Reports
 
 The diagramatic representation of the project is shown thorugh UML designing. 
 Architecture Diagram: https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/UMLdiagram/Architecture.PNG  
@@ -39,6 +52,4 @@ https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Source/Planov
 Designed Wireframes are pushed to the link:
 https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Documentation/Wireframes
 
-Screenshots for the Web Application are given in the link below:
-https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Documentation/Screenshots
 
