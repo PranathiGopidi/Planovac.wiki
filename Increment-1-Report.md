@@ -67,6 +67,7 @@ Discuss button views all the discussions between students and also professor.
 A detailed report named ASE_Project_Increment1_Report is pushed into Documentation folder in Github which is available in the link provided: https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Documentation/Reports
 
 The diagramatic representation of the project is shown thorugh UML designing. 
+
 Architecture Diagram:
 
 ![](https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/UMLdiagram/Architecture.PNG)
