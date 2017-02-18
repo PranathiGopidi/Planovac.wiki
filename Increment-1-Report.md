@@ -7,9 +7,9 @@ Planovac means "scheduler" in Czech Language. The project is intended to create 
 As the report too long to present in Wiki Page, a detailed report named ASE_Project_Increment1_Report is pushed into Documentation folder in Github which is available in the link provided: https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Documentation/Reports
 
 The diagramatic representation of the project is shown thorugh UML designing. 
-Architecture Diagram: https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/UMLdiagram/Architecture.PNG
+Architecture Diagram: https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/UMLdiagram/Architecture.PNG  
 Sequence Diagram: 
-https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/UMLdiagram/New%20Student%20Registration_Seq%20Diagram.png
+https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/UMLdiagram/New%20Student%20Registration_Seq%20Diagram.png  
 Class Diagram:
 
 
