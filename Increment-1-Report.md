@@ -34,9 +34,25 @@ This pages uses Google calendar API, so the students can view their events, task
 
 ![](https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/Screenshots/calendar2.PNG)
 
+Tasks:
 
+![](https://raw.githubusercontent.com/PranathiGopidi/ASETeam10/master/Increment1/Documentation/Screenshots/tasks.PNG)
 
- A detailed report named ASE_Project_Increment1_Report is pushed into Documentation folder in Github which is available in the link provided: https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Documentation/Reports
+Tasks button consists of current tasks, add tasks and delete tasks where students can plan and update their tasks accordingly.
+
+Collaborate:
+
+![](https://raw.githubusercontent.com/PranathiGopidi/ASETeam10/master/Increment1/Documentation/Screenshots/collaborate.PNG)
+
+Collaborate button consists of connecting with friends and professor.
+
+Classes:
+
+![](https://raw.githubusercontent.com/PranathiGopidi/ASETeam10/master/Increment1/Documentation/Screenshots/classes.PNG)
+
+Classes button allows a student to add, drop or view classes.
+
+A detailed report named ASE_Project_Increment1_Report is pushed into Documentation folder in Github which is available in the link provided: https://github.com/PranathiGopidi/ASETeam10/tree/master/Increment1/Documentation/Reports
 
 The diagramatic representation of the project is shown thorugh UML designing. 
 Architecture Diagram: https://github.com/PranathiGopidi/ASETeam10/blob/master/Increment1/Documentation/UMLdiagram/Architecture.PNG  
