@@ -33,8 +33,8 @@ Code for the database creation are presented below:
 ![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/code.PNG)   
  
 Testing done through Firebug, which shows the inspector for errors in Html page.   
+![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/firebug.bmp)  
 
- 
 Testing done through Selenium IDE which shows the    
 ![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/seleniumIDE.bmp)
 
