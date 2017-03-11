@@ -1,1 +1,0 @@
-**Welcome to Project Increment 2 Wiki Page!**
