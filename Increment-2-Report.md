@@ -43,19 +43,13 @@ Code for the database creation are presented below:
 
 Testing done through Firebug, which shows the inspector for errors in Html page.
  
-Testing done through Selenium IDE which shows the 
- 
+Testing done through Selenium IDE which shows the    
 
+![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/selenium.PNG)   
 
- 
+Testing done through Yslow plugin which gives Grade B for Planovac Web Application.    
+![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/yslow.PNG)   
 
-
-
-
-
-
-
-Testing done through Yslow plugin which gives Garde B for Planovac Web Application.
 
  
 
