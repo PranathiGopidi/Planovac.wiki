@@ -36,6 +36,7 @@ Testing done through Firebug, which shows the inspector for errors in Html page.
 
  
 Testing done through Selenium IDE which shows the    
+![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/seleniumIDE.bmp)
 
 ![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/selenium.PNG)   
 
