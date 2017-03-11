@@ -3,18 +3,14 @@
 The suggested changes are modified in the Project increment 2. Along with it, new additions to the application like creation of Mongo DB and a new feature Discussion forum are implemented for Project Increment 2. 
 A new user is created in the application by signing into Register Page of Planovac.
  
-After successful registration, the user is directed to the login page where the user credentials need to entered to login into the Web application.
- 
+After successful registration, the user is directed to the login page where the user credentials need to entered to login into the Web application.    
+![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/loginp.PNG)   
+
 After successful login, a pop up message is shown on the top on the wegpage.
- 
+![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/loginp2.PNG) 
 
-The about page is shown with the user created name showing “hello user”.
- 
-
-
-
-
-
+The about page is shown with the user created name showing “hello user”.    
+![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/homep.PNG)
 In the profile the user details are shown by which the user created the account.
  
 The discussion forum is created where new topics are created and the last topics created are shown by clicking in ‘Show Topics’ button.
