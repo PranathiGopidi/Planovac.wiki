@@ -44,15 +44,15 @@ Testing done through Yslow plugin which gives Grade B for Planovac Web Applicati
 ![](https://github.com/PranathiGopidi/Planovac/blob/master/Increment2/Documentation/Screenshots/yslow.PNG)   
 
 **References:**
-(i)	When I Work
-http://wheniwork.com/l/aw-schedule-maker
-(ii)	Team Snap
-http://developer.teamsnap.com/
-(iii)	MongoDB Documentation
-https://docs.mongodb.com/
-(iv)	Google Calendar API
-https://developers.google.com/google-apps/calendar/
-(v)	Creately Web Service
+(i)	When I Work   
+http://wheniwork.com/l/aw-schedule-maker   
+(ii)	Team Snap   
+http://developer.teamsnap.com/   
+(iii)	MongoDB Documentation   
+https://docs.mongodb.com/   
+(iv)	Google Calendar API    
+https://developers.google.com/google-apps/calendar/   
+(v)	Creately Web Service    
 https://creately.com/Draw-UML-and-Class-Diagrams-Online
 
  
